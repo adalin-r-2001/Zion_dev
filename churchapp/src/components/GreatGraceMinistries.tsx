@@ -2,7 +2,7 @@ import React from "react";
 
 const GreatGraceMinistries: React.FC = () => {
   return (
-    <section style={{ padding: "4rem 2rem", fontFamily: "Merriweather, serif", lineHeight: "1.8", textAlign: "justify", textJustify: "inter-word" }}>
+  <section className="section container" style={{ fontFamily: "Merriweather, serif", lineHeight: "1.8" }}>
       
       {/* Page Title */}
       <div style={{ marginBottom: "3rem" }}>
@@ -30,7 +30,7 @@ const GreatGraceMinistries: React.FC = () => {
       {/* Activities & Programs */}
       <div style={{ marginBottom: "4rem" }}>
         <h2 style={{ color: "rgb(200, 209, 217)" }}>Our Programs & Activities</h2>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "2rem", marginTop: "1.5rem" }}>
+        <div className="grid-2" style={{ marginTop: "1.5rem" }}>
           <div style={{ background: "#fff", padding: "1.5rem", borderRadius: "12px", boxShadow: "0 4px 12px rgba(0,0,0,0.08)", border: "1px solid rgba(44, 62, 80, 0.1)" }}>
             <h3 style={{ color: "#2c3e50", marginTop: 0 }}>📚 Free Tuition Program</h3>
             <p style={{ color: "#555", lineHeight: "1.7" }}>
@@ -73,7 +73,7 @@ const GreatGraceMinistries: React.FC = () => {
           <strong> Sathiskar and Orissa</strong>, spreading God's love and establishing churches in communities where believers were few.
         </p>
 
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "2rem", marginTop: "1.5rem" }}>
+        <div className="grid-2" style={{ marginTop: "1.5rem" }}>
           <div style={{ background: "linear-gradient(135deg, #e8f4f8 0%, #d4e9f0 100%)", padding: "2rem", borderRadius: "12px", border: "2px solid #2c3e50" }}>
             <h3 style={{ color: "#2c3e50", marginTop: 0, fontSize: "1.5rem" }}>10+ Missionaries</h3>
             <p style={{ color: "#2c3e50", lineHeight: "1.8", marginBottom: 0 }}>

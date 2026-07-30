@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import About from "./components/About";
 import Contact from "./components/Contact";
@@ -8,7 +8,7 @@ import GreatGraceMinistries from "./components/GreatGraceMinistries";
 function App() {
   return (
     <>
-      <BrowserRouter>
+      <HashRouter>
       <Navbar />
         <main style={{ padding: "1rem" }}>
           <Routes>
@@ -19,7 +19,7 @@ function App() {
           </Routes>
         </main>
         <Footer />
-      </BrowserRouter>
+      </HashRouter>
     </>
   );
 }

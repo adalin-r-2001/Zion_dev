@@ -2,7 +2,7 @@ import React from "react";
 
 const Contact: React.FC = () => {
   return (
-    <section style={{ color: "#111", maxWidth: "900px", margin: "0 auto", padding: "1rem" }}>
+    <section className="section container" style={{ color: "#111" }}>
       <h1 style={{ color: "#2c3e50", marginBottom: "1rem" }}>Contact Us</h1>
       <p style={{ lineHeight: "1.75", color: "#333", marginBottom: "1.5rem" }}>
         We would love to hear from you. Reach out with prayer requests, questions, or to learn more about our services and ministries.

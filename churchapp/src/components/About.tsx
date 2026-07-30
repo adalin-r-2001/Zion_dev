@@ -220,17 +220,17 @@ const About: React.FC = () => {
     ];
 
     return (
-        <section id="about" style={{ padding: "4rem 2rem", fontFamily: "Merriweather, serif", lineHeight: "1.8", textAlign: "justify", textJustify: "inter-word" }}>
+        <section id="about" className="section container" style={{ fontFamily: "Merriweather, serif", lineHeight: "1.8" }}>
 
             {/* Church Name + Logo */}
-            <div style={{ display: "flex", alignItems: "center", marginBottom: "3rem" }}>
-                <img src={churchLogo} alt="Church Logo" style={{ width: "70px", marginRight: "1rem" }} />
+            <div className="row" style={{ marginBottom: "3rem" }}>
+                <img src={churchLogo} alt="Church Logo" className="responsive-img" style={{ width: "70px", marginRight: "1rem" }} />
                 <h1 style={{ fontSize: "2.5rem", margin: 0, color: "rgb(200, 209, 217)" }}>Zion Church</h1>
             </div>
 
             {/* Founder Section */}
-            <div style={{ display: "flex", alignItems: "center", marginBottom: "4rem" }}>
-                <img src={founderPhoto} alt="Pastor A. Ravi" style={{ width: "220px", borderRadius: "10px", marginRight: "2rem", boxShadow: "0 4px 8px rgba(0,0,0,0.2)" }} />
+            <div className="stack-mobile" style={{ alignItems: "center", marginBottom: "4rem" }}>
+                <img src={founderPhoto} alt="Pastor A. Ravi" className="responsive-img" style={{ width: "220px", borderRadius: "10px", boxShadow: "0 4px 8px rgba(0,0,0,0.2)" }} />
                 <div>
                     <h2 style={{ color: "rgb(200, 209, 217)" }}>Our History</h2>
                     <p>
@@ -249,7 +249,7 @@ const About: React.FC = () => {
             </div>
 
             {/* History Section */}
-            <div style={{ display: "flex", alignItems: "center", marginBottom: "4rem" }}>
+            <div className="stack-mobile" style={{ alignItems: "center", marginBottom: "4rem" }}>
                 <div>
                     <h2 style={{ color: "rgb(200, 209, 217)" }}>Our Journey of Faith</h2>
                     <div>
@@ -272,13 +272,13 @@ const About: React.FC = () => {
                     </div>
 
                 </div>
-                <img src={churchBuilding} alt="Church Building" style={{ width: "300px", borderRadius: "10px", marginLeft: "2rem", boxShadow: "0 4px 8px rgba(0,0,0,0.2)" }} />
+                <img src={churchBuilding} alt="Church Building" className="responsive-img" style={{ width: "300px", borderRadius: "10px", boxShadow: "0 4px 8px rgba(0,0,0,0.2)" }} />
             </div>
 
             {/* Activities Section */}
             <div style={{ marginBottom: "4rem" }}>
                 <h2 style={{ color: "rgb(200, 209, 217)" }}>Church Activities</h2>
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "1.5rem", marginTop: "1rem" }}>
+                <div className="grid-2" style={{ marginTop: "1rem" }}>
                     <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gap: "0.75rem" }}>
                         <li style={{ display: "flex", alignItems: "flex-start", gap: "0.75rem" }}>
                             <span style={{ color: "#f1c40f", fontSize: "1.25rem", lineHeight: 1 }}>✝︎</span>
